@@ -8,15 +8,14 @@
   ],
   "btbn": {
     "repo": "BtbN/FFmpeg-Builds",
-    "commit": "8267213e26c1031621e6e1210fe3aa4867214f6a",
-    "branch": "master",
-    "matches_asset_tag": "autobuild-2026-08-31-13-27"
+    "commit": "451e14d68f79cb7aa7916ff7f50961fc306ffb1f",
+    "branch": "master"
   },
   "ffmpeg": {
     "repo": "https://github.com/FFmpeg/FFmpeg.git",
     "branch": "release/9.0",
-    "commit": "e47273f4d9227152dcbf543cebaf9e2430ddbcc4",
-    "describe": "n9.0.1-11-ge47273f4d9"
+    "commit": "705a6ef6d64190305d29e74eb05b2278f9083ed7",
+    "describe": "n9.0.3-7-g705a6ef6d6"
   },
   "target": "win64",
   "variant": "lgpl-shared",
